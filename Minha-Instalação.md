@@ -1,1 +1,0 @@
-Esta é minha instalação do Home Assistant!
